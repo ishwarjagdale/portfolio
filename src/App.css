@@ -1,0 +1,240 @@
+#nameCard {
+    h1 {
+        font-family: var(--heading), system-ui, sans-serif;
+        font-size: 32px;
+    }
+
+    h1 + h4 {
+        font-family: var(--mono), ui-monospace, monospace;
+        font-weight: 500;
+        color: var(--accent);
+    }
+}
+
+#aboutMe {
+    font-family: var(--heading), system-ui, sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.sectionTitle {
+    display: block;
+    font-family: var(--mono), ui-monospace, monospace;
+    font-size: 14px;
+    color: oklch(45% .006 80);
+    margin-bottom: 20px;
+}
+
+.info, .skill {
+    font-family: var(--mono), ui-monospace, monospace;
+    font-size: 14px;
+    color: var(--main-text);
+    margin-bottom: 8px;
+}
+
+div.infoBlock {
+    display: flex;
+    flex-direction: column;
+}
+
+div.socialsBlock {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    transition: all 1s ease-in-out;
+
+
+    a {
+        margin: 0;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        color: var(--main-text);
+    }
+
+}
+
+div.skillBlock {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    margin-bottom: 20px;
+
+    .skill, .skillLabel {
+        font-size: 12px;
+        white-space: nowrap;
+        padding: 6px 8px;
+        border: 1px dashed var(--border-light);
+        border-radius: 4px;
+        height: min-content;
+        margin-block: 0;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+
+    .skillLabel {
+        font-weight: bold;
+        color: var(--light-text);
+        background: var(--accent);
+        border: 1px solid var(--accent);
+        /*border: 1px solid black;*/
+        /*color: black;*/
+        /*background: transparent;*/
+    }
+
+    .skill:hover {
+        background: var(--accent);
+        color: var(--light-text);
+        border: 1px dashed var(--accent);
+    }
+}
+
+.endBlock {
+    margin-top: auto;
+    text-align: center;
+
+    .skillLabel {
+        font-size: 11px;
+    }
+}
+
+#resume {
+    font-family: var(--heading), ui-monospace, monospace;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 12px;
+    background: var(--accent);
+    color: var(--light-text);
+    outline: none;
+    border: none;
+    border-radius: 4px;
+    width: 100%;
+    display: block;
+    text-decoration: none;
+}
+
+
+.expBlock, .eduBlock {
+    > ul, > li {
+        list-style: none;
+        margin: 0;
+    }
+
+    > ul {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .jobTitle, .eduTitle, prjTitle {
+        display: flex;
+        align-items: center;
+
+        :first-child {
+            font-family: var(--heading), system-ui, sans-serif;
+            font-size: 18px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        :last-child {
+            color: var(--accent);
+        }
+
+        :first-child::after {
+            content: " ";
+            background: var(--secondary-text);
+            border-radius: 100%;
+            width: 2px;
+            aspect-ratio: 1;
+            display: inline-block;
+            margin-inline: 8px;
+            padding: 1px;
+        }
+    }
+
+    .eduTitle {
+        :last-child {
+            color: var(--main-text);
+        }
+        :first-child::after {
+            content: none;
+        }
+    }
+
+    .timeline {
+        display: flex;
+        align-items: center;
+
+        span {
+            font-size: 12px;
+            color: var(--muted-text);
+            font-family: var(--mono), ui-monospace, monospace;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+        }
+
+        span:not(span:first-child)::before {
+            margin-inline: 10px;
+            content: "";
+            display: inline-block;
+            background: var(--muted-text);
+            height: 1px;
+            width: 10px;
+        }
+
+        span:last-child::before {
+            border-radius: 100%;
+            width: 1px!important;
+            height: 1px!important;
+            padding: 1px;
+            aspect-ratio: 1;
+        }
+    }
+
+    p, li > ul > li {
+        font-family: var(--sans), system-ui, sans-serif;
+        font-size: 14px;
+        color: var(--secondary-text);
+        text-align: justify;
+    }
+
+    p {
+        margin-top: 10px;
+        color: var(--main-text);
+    }
+
+    li > ul {
+        margin-top: 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        li {
+            list-style: none;
+        }
+    }
+}
+
+.certBlock, .projectBlock {
+    display: flex;
+    flex-direction: column;
+    font-weight: 500;
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        li {
+            font-size: 16px;
+            list-style: none;
+        }
+    }
+
+}
