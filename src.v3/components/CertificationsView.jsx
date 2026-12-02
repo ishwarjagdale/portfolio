@@ -32,7 +32,7 @@ export function CertificationsView() {
                     </h3>
                     <div className={"flex flex-col items-start text-sm font-[Jetbrains_Mono] text-gray-400 flex-wrap"}>
                         <span>{certification.year}</span>
-                        {certification.link && <a className={"hover:underline"} href={certification.link}
+                        {certification.link && <a className={"hover:underline break-all"} href={certification.link}
                                             target={"_blank"}>{certification.link} ↗</a>}
                     </div>
                 </li>)
