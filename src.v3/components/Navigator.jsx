@@ -24,7 +24,7 @@ export function Navigator({order}) {
         "items-center justify-between fixed bottom-8 right-0 left-0 font-[Jetbrains_mono]"}>
         {
             order.map(view =>
-                <a key={view + "NavigatorLink"} onClick={handleClick} className={"hover:text-teal-400"} href={`#${view}`}>[{view}]</a>
+                <a key={view + "NavigatorLink"} onClick={handleClick} className={"hover:text-teal-400"} href={`#${view}`}>&lt;{view}/&gt;</a>
             )
         }
     </div>
