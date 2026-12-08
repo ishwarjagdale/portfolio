@@ -1,7 +1,7 @@
 import {useEffect, useRef} from "react";
 import {NameCard} from "./components/NameCard.jsx";
 import {Navigator} from "./components/Navigator.jsx";
-// import {SkillsView} from "./components/SkillsView.jsx";
+import {SkillsView} from "./components/SkillsView.jsx";
 import {ProjectsView} from "./components/ProjectsView.jsx";
 // import {ContactMeView} from "./components/ContactMeView.jsx";
 import {ExperienceView} from "./components/ExperienceView.jsx";
@@ -9,8 +9,8 @@ import {CertificationsView} from "./components/CertificationsView.jsx";
 
 const navigationOrder = {
     experience: ExperienceView,
+    skills: SkillsView,
     projects: ProjectsView,
-    // skills: SkillsView,
     certifications: CertificationsView,
     // contactMe: ContactMeView,
 }
